@@ -1,0 +1,22 @@
+{
+  "name": "rapier3d-build-wasm",
+  "version": "0.0.1",
+  "description": "Custom Rapier3D WASM build for playbox",
+  "license": "Apache-2.0",
+  "type": "module",
+  "module": "rapier.js",
+  "types": "rapier.d.ts",
+  "sideEffects": [
+    "./*.js"
+  ],
+  "files": [
+    "**/*.js",
+    "**/*.d.ts",
+    "**/*.wasm",
+    "**/*.map"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tynrare/rapier3d-build-wasm.git"
+  }
+}
